@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ЭСС - Интеллектуальные транспортные системы</title>
+    <link rel="stylesheet" href="style.css">
+	<link rel="shortcut icon" href="favicon.ico" type="image/x-icon">
+
+
+
+
+<style id="final-unified-style">
+html{scroll-behavior:smooth}
+.page-anchor{display:block;height:0!important;width:0!important;overflow:hidden!important;visibility:hidden!important;position:relative;top:-96px}
+body{background:#f7f9fc}
+.site-header-live{
+  background:linear-gradient(90deg,#061326,#0b3d67);
+  border-bottom:1px solid rgba(56,160,255,.35);
+  position:sticky;
+  top:0;
+  z-index:500;
+}
+.site-header-inner{
+  width:min(1320px,92vw);
+  margin:0 auto;
+  min-height:92px;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+}
+.brand{display:flex;align-items:center;text-decoration:none}
+.brand img{width:310px;max-width:38vw;height:auto;display:block;object-fit:contain}
+.site-nav{display:flex;align-items:center;gap:44px}
+.site-nav a{
+  color:#fff;
+  text-decoration:none;
+  font-weight:800;
+  font-size:15px;
+  letter-spacing:.04em;
+  position:relative;
+  padding:8px 0;
+}
+.site-nav a::after{
+  content:"";
+  position:absolute;
+  left:0;
+  bottom:0;
+  width:0;
+  height:2px;
+  background:#28a8ff;
+  transition:width .22s ease;
+}
+.site-nav a:hover::after{width:100%}
+.hero-final{
+  position:relative;
+  width:100%;
+  margin:0!important;
+  padding:0!important;
+  line-height:0;
+  background:#061426;
+  overflow:hidden;
+}
+.hero-bg-final{
+  display:block;
+  width:100%;
+  height:auto;
+  margin:0;
+  padding:0;
+}
+.hero-buttons-real{
+  position:absolute;
+  left:31.5%;
+  right:3.5%;
+  bottom:6.2%;
+  display:grid;
+  grid-template-columns:repeat(4,1fr);
+  align-items:center;
+  justify-items:center;
+  gap:18px;
+  z-index:30;
+}
+.hero-card{
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  justify-content:center;
+  gap:12px;
+  text-decoration:none!important;
+  color:#fff!important;
+  background:transparent!important;
+  border:0!important;
+  outline:0!important;
+  box-shadow:none!important;
+  line-height:1.18;
+  transition:transform .22s ease,filter .22s ease;
+}
+.hero-card:hover{transform:scale(1.13);filter:drop-shadow(0 0 24px rgba(0,160,255,.95))}
+.hero-card-circle{
+  width:82px;
+  height:82px;
+  border-radius:50%;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  background:radial-gradient(circle at 50% 45%,rgba(43,145,255,.85),rgba(6,41,96,.95) 60%,rgba(1,14,42,.98) 100%);
+  border:2px solid rgba(130,216,255,.95);
+  box-shadow:0 0 0 9px rgba(0,120,255,.20),0 0 34px rgba(0,133,255,.78),inset 0 0 18px rgba(92,190,255,.45);
+  transition:box-shadow .22s ease,border-color .22s ease;
+}
+.hero-card:hover .hero-card-circle{
+  border-color:#d6f6ff;
+  box-shadow:0 0 0 12px rgba(0,145,255,.25),0 0 52px rgba(0,170,255,1),inset 0 0 26px rgba(139,221,255,.6);
+}
+.hero-card-circle svg{width:48px;height:48px;fill:none;stroke:#fff;stroke-width:3.1;stroke-linecap:round;stroke-linejoin:round}
+.hero-card-title{font-weight:800;font-size:18px;letter-spacing:.02em;text-align:center;color:#fff;text-shadow:0 2px 8px rgba(0,0,0,.75);white-space:nowrap}
+@media(max-width:1000px){
+  .site-header-inner{min-height:78px;flex-direction:column;justify-content:center;gap:10px;padding:12px 0}
+  .site-nav{gap:20px;flex-wrap:wrap;justify-content:center}
+  .brand img{width:260px;max-width:80vw}
+  .hero-final{overflow-x:auto}
+  .hero-bg-final{min-width:1120px;width:1120px;max-width:none}
+  .hero-buttons-real{left:340px;right:auto;width:730px}
+}
+</style>
+
+</head>
+<body>
+
+<header class="site-header-live">
+  <div class="site-header-inner">
+    <a class="brand" href="index.html" aria-label="НПП ЭСС">
+      <img src="logo-header-provided.png" alt="НПП «ЭСС»">
+    </a>
+    <nav class="site-nav">
+      <a href="index.html#about">О НАС</a>
+      <a href="index.html#products">ПРОДУКТЫ</a>
+      <a href="its.html">ИТС</a>
+      <a href="index.html#contacts">КОНТАКТЫ</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero-final">
+  <img class="hero-bg-final" src="main-hero-provided.png" alt="Интеллектуальные транспортные системы">
+  <div class="hero-buttons-real">
+    <a href="maskilon.html" class="hero-card hero-card-monitoring" aria-label="Мониторинг">
+      <span class="hero-card-circle"><svg viewBox="0 0 64 64"><rect x="10" y="14" width="44" height="32" rx="3"/><path d="M16 38 L26 30 L34 34 L47 22"/><path d="M26 52 H38"/><path d="M32 46 V52"/></svg></span>
+      <span class="hero-card-title">МОНИТОРИНГ</span>
+    </a>
+    <a href="ess-sys.html" class="hero-card hero-card-software" aria-label="Программное обеспечение">
+      <span class="hero-card-circle"><svg viewBox="0 0 64 64"><rect x="10" y="14" width="44" height="36" rx="4"/><path d="M10 24 H54"/><path d="M29 34 L22 41 L29 48"/><path d="M35 34 L42 41 L35 48"/></svg></span>
+      <span class="hero-card-title">ПРОГРАММНОЕ<br>ОБЕСПЕЧЕНИЕ</span>
+    </a>
+    <a href="vgk.html" class="hero-card hero-card-vgk" aria-label="Весогабаритный контроль">
+      <span class="hero-card-circle"><svg viewBox="0 0 64 64"><rect x="12" y="28" width="28" height="16" rx="2"/><path d="M40 32 H49 L56 38 V44 H40"/><circle cx="22" cy="47" r="4"/><circle cx="48" cy="47" r="4"/><path d="M18 22 H34"/><path d="M20 18 H32"/></svg></span>
+      <span class="hero-card-title">ВЕСОГАБАРИТНЫЙ<br>КОНТРОЛЬ</span>
+    </a>
+    <a href="maskilon.html" class="hero-card hero-card-photo" aria-label="Фотовидеофиксация">
+      <span class="hero-card-circle"><svg viewBox="0 0 64 64"><path d="M12 24 H46 V42 H12 Z"/><path d="M46 30 L56 25 V41 L46 36 Z"/><path d="M20 48 L30 42"/><path d="M17 52 H28"/></svg></span>
+      <span class="hero-card-title">ФОТОВИДЕО<br>ФИКСАЦИЯ</span>
+    </a>
+  </div>
+</section>
+
+
+
+
+
+
+
+    
+
+    
+
+    <section id="about" style="padding: 80px 0;">
+        <div class="container">
+            <h2 class="section-title">О нас</h2>
+            <p>Компания «ЭСС» — российский разработчик решений в сфере ИТС. Мы являемся резидентом Сколково и создаем передовые технологии мониторинга.</p>
+        </div>
+    </section>
+
+    <section id="products" style="background: #fafafa; padding: 80px 0;">
+        <div class="container">
+            <h2 class="section-title">Продукты</h2>
+            <div class="grid">
+                <div class="card">
+                    <div>
+                        <span class="card-tag">Оборудование</span>
+                        <h3>ФВФ</h3>
+                        <p>Комплексы фотовидеофиксации нарушений ПДД.</p>
+                    </div>
+                    <a href="stub.html?name=ФВФ" class="btn">Подробнее &rarr;</a>
+                </div>
+
+                <div class="card">
+                    <div>
+                        <span class="card-tag">Весовой контроль</span>
+                        <h3>ВГК</h3>
+                        <p>Автоматические пункты весогабаритного контроля.</p>
+                    </div>
+                    <a href="vgk.html" class="btn">Подробнее &rarr;</a>
+                </div>
+
+                <div class="card">
+                    <div>
+                        <span class="card-tag">Мониторинг</span>
+                        <h3>ПО МАСКИЛОН</h3>
+                        <p>Интеллектуальная система анализа транспортных потоков.</p>
+                    </div>
+                    <a href="maskilon.html" class="btn">Подробнее &rarr;</a>
+                </div>
+
+                <div class="card" style="border: 2px solid var(--color-accent);">
+                    <div>
+                        <span class="card-tag">ИТС</span>
+                        <h3>ИТС / ПО ЕПУТС</h3>
+                        <p>Описание решений ЭСС в области ИТС и подраздел ПО ЕПУТС «ГЕОНЕТ-КОР».</p>
+                    </div>
+                    <a href="its.html" class="btn">Перейти в раздел &rarr;</a>
+                </div>
+				
+				<div class="card">
+                    <div>
+                        <span class="card-tag">Оборудование</span>
+                        <h3>ПО ESS_SYS</h3>
+                        <p>Автоматическая фиксация фото- и видеоматериалов.</p>
+                    </div>
+                    <a href="ess-sys.html" class="btn">Подробнее &rarr;</a>
+                </div>
+				
+            </div>
+        </div>
+    </section>
+
+    <section id="contacts" style="padding: 80px 0;">
+        <div class="container">
+            <h2 class="section-title">Контакты</h2>
+            <p><strong>Юридический адрес:</strong> 129226, г. Москва, вн.тер.г. муниципальный округ Ростокино,  ул. Сельскохозяйственная, д. 17, к. 1, помещ. 9/П</p>
+            <p><strong>Почтовый адрес:</strong> 199004, г. Санкт-Петербург, пр. Средний В.О., дом 33 А, а/я 35</p>
+            <p><strong>Email:</strong> info@spe-ess.ru</p>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container header-wrap">
+            <p>© 2025 ООО «НПП «ЭСС»</p>
+			<div class="sk-part">
+				<img src="skolkovo-15.png" alt="Сколково">
+			</div>
+        </div>
+    </footer>
+
+</body>
+</html>
